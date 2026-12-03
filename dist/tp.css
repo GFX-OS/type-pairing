@@ -209,6 +209,6 @@
 .tpt .text-body{margin-bottom:18px}
 .tpt .shd,.tpt .shd:first-child{margin:var(--space-section,64px) 0 var(--space-m,24px);padding-top:var(--space-section,64px);border-top:1px solid var(--_surface---surface-line)}
 .tpt .shd>:last-child{margin-bottom:0}
-.tpt .tpt-lead{margin:0 0 var(--space-s,16px)}
+.tpt .tpt-lead{margin:var(--space-m,24px) 0 var(--space-s,16px)}
 .tpt .tpt-foot{margin:var(--space-m,24px) 0 8px}
 .tpt a.text-link-inline{color:var(--_surface---surface-text);display:inline!important}
