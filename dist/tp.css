@@ -201,3 +201,14 @@
 .tpt .seg button{flex:1;padding:7px 8px}
 .tpt .verdict{font-size:19px}
 }
+/* v1.0.3: section heads and notes follow the site style guide (text classes, Blueprint surface, Space Section, Surface Line). The tool UI keeps its own style. */
+.tpt{--_surface---surface-text:#E8ECF7;--_surface---surface-muted:var(--mist,#A9B3CC);--_surface---surface-accent:var(--orange-red,#ED6624);--_surface---surface-line:#8fb0ff21}
+.tpt :is(.text-eyebrow,.text-title,.text-body,.text-caption){margin-top:0}
+.tpt .text-eyebrow{margin-bottom:12px}
+.tpt .text-title{margin-bottom:16px}
+.tpt .text-body{margin-bottom:18px}
+.tpt .shd,.tpt .shd:first-child{margin:var(--space-section,64px) 0 var(--space-m,24px);padding-top:var(--space-section,64px);border-top:1px solid var(--_surface---surface-line)}
+.tpt .shd>:last-child{margin-bottom:0}
+.tpt .tpt-lead{margin:0 0 var(--space-s,16px)}
+.tpt .tpt-foot{margin:var(--space-m,24px) 0 8px}
+.tpt a.text-link-inline{color:var(--_surface---surface-text);display:inline!important}
